@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Random User</string>
+
+    <!-- Screen Titles -->
+    <string name="title_random_users">Random Users</string>
+    <string name="title_user_details">User Details</string>
+
+    <!-- User Info Labels -->
+    <string name="label_email">Email</string>
+    <string name="label_phone">Phone</string>
+    <string name="label_cell">Cell</string>
+    <string name="label_address">Address</string>
+    <string name="label_personal_info">Personal Info</string>
+
+    <!-- Status Messages -->
+    <string name="message_no_users_found">No users found</string>
+    <string name="message_something_went_wrong">Something went wrong</string>
+    <string name="message_loading">Loading…</string>
+
+    <!-- Action Labels -->
+    <string name="action_try_again">Try Again</string>
+</resources>
